@@ -1,6 +1,8 @@
 /**
  * WHITE BOUNDARY = 0
  */
+// First Open Maker COde ANd then Create new project And then go to extention ANd in the serch paste this Link github:lewfer/mb-motors the select that extention 
+// after select extention paste this code to makercode.
 // SEARCH FOR 1 SECOND
 function searchForOpponent () {
     // REVERSE LEFT
